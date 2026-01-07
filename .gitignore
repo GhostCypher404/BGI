@@ -1,0 +1,46 @@
+# ============================
+# BangDev / BGI — .gitignore
+# ============================
+
+# Build outputs
+/build/
+/*.dSYM/
+/*.dSYM/**
+
+# Local binaries
+/nob
+/nob_*
+/*.exe
+/*.out
+/*.app
+
+# OS junk
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Editors / temp
+*~
+\#*\#
+.\#*
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Compiler artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.dylib
+*.so
+
+# Optional: cache folders (if they appear later)
+.cache/
+.vscode/
+.idea/
