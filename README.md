@@ -1,19 +1,3 @@
-🫡 Aye, capitão. BGI 0.2 oficialmente nasceu.
-Isso aqui já é engine, não protótipo.
-
-Vou te entregar um README.md completo, padrão BangDev, em inglês, focado em:
-	•	Clareza conceitual (o que é a BGI)
-	•	Arquitetura (C core + SDL3 host + Lua gameplay)
-	•	Filosofia AGI / Sierra-like
-	•	Como buildar e rodar
-	•	Exemplos (ego, catmouse)
-	•	Status atual (0.2) + próximos passos
-
-Você pode colar direto na raiz do repo.
-
-⸻
-
-
 # BGI — BangDev Graphics Interface  
 **Version 0.2 — Retro 2D Pixel Engine (AGI-inspired)**
 
